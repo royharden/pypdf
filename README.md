@@ -6,6 +6,9 @@
 
 # pypdf
 
+Portfolio study: [Synthetic PDF page manifest](studies/pypdf-page-manifest/README.md).
+It uses blank, in-memory PDFs to demonstrate ordered page geometry with pypdf.
+
 pypdf is a free and open-source pure-python PDF library capable of splitting,
 [merging](https://pypdf.readthedocs.io/en/stable/user/merging-pdfs.html),
 [cropping, and transforming](https://pypdf.readthedocs.io/en/stable/user/cropping-and-transforming.html)
